@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Exotic Cabaret">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a0814"/>
+      <stop offset="100%" stop-color="#0a0a0c"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff3c4"/>
+      <stop offset="100%" stop-color="#e8c56a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <ellipse cx="400" cy="430" rx="260" ry="28" fill="#ff2d6a" opacity="0.18"/>
+  <text x="400" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="url(#gold)">EXOTIC CABARET</text>
+  <text x="400" y="190" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="16" letter-spacing="6" fill="#ff7aa8">SLOT · 3 × 3</text>
+  <g fill="none" stroke="#e8c56a" stroke-width="2" opacity="0.85">
+    <rect x="190" y="230" width="120" height="150" rx="10"/>
+    <rect x="340" y="230" width="120" height="150" rx="10"/>
+    <rect x="490" y="230" width="120" height="150" rx="10"/>
+  </g>
+  <text x="250" y="318" text-anchor="middle" font-size="36" fill="#ff2d6a">★</text>
+  <text x="400" y="318" text-anchor="middle" font-size="36" fill="#e8c56a">♦</text>
+  <text x="550" y="318" text-anchor="middle" font-size="36" fill="#ff2d6a">★</text>
+</svg>

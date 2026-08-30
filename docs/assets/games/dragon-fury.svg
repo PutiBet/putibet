@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Dragon Fury">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0808"/>
+      <stop offset="100%" stop-color="#0a0a0c"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a87820"/>
+      <stop offset="100%" stop-color="#fff3c4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <text x="400" y="130" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="url(#gold)">DRAGON FURY</text>
+  <text x="400" y="168" text-anchor="middle" font-family="serif" font-size="22" fill="#ff4a4a">龍怒</text>
+  <text x="400" y="200" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="16" letter-spacing="6" fill="#e8c56a">SLOT · 5 × 3</text>
+  <g fill="none" stroke="#e8c56a" stroke-width="1.8">
+    <rect x="95" y="240" width="108" height="140" rx="8"/>
+    <rect x="221" y="240" width="108" height="140" rx="8"/>
+    <rect x="347" y="240" width="108" height="140" rx="8"/>
+    <rect x="473" y="240" width="108" height="140" rx="8"/>
+    <rect x="599" y="240" width="108" height="140" rx="8"/>
+  </g>
+  <text x="149" y="322" text-anchor="middle" font-size="28" fill="#ff4a4a">龍</text>
+  <text x="275" y="322" text-anchor="middle" font-size="28" fill="#e8c56a">♦</text>
+  <text x="401" y="322" text-anchor="middle" font-size="28" fill="#ff4a4a">龍</text>
+  <text x="527" y="322" text-anchor="middle" font-size="28" fill="#e8c56a">★</text>
+  <text x="653" y="322" text-anchor="middle" font-size="28" fill="#ff4a4a">龍</text>
+</svg>
